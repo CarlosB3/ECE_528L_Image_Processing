@@ -12,10 +12,12 @@
  *  1. Character test (main2 in ST7735TestMain.c): characters in different sizes and colors
  *  2. Graphics test (main8 in ST7735TestMain.c): plots a cubic and a linear function
  *  3. Shapes test: rectangles, lines, and circles
- *  4. Main test: displays cat.jpg (converted to src/cat.c with tools/image_to_st7735.py)
- *     and its Sobel edge-detected version (see Edge_Detection.c):
- *      - Press S1 (P1.1) to display the original image (LED1 off)
- *      - Press S2 (P1.4) to display the edge-detected image (LED1 on)
+ *  4. Main test: displays Cat and Pikachu images and their
+ *     Sobel edge-detected versions.
+ *      - S1 cycles between original images (LED1 off).
+ *      - S2 alternates between edge detection and my name and
+ *      favorite color screen (LED1 on).
+ *      - S1 resets the screen selection to the original image.
  *
  * The ST7735 uses the following SPI configuration:
  *  - SPI Mode 0
