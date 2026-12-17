@@ -108,6 +108,6 @@ The program successfully cycles between the Cat and Pikachu images, applies Sobe
 
 ## References
 
-- [MSP432P4xx Technical Reference Manual](https://www.ti.com/lit/ug/slau356i/slau356i.pdf)
+- [MSP432P4xx Technical Reference Manual](https://web.archive.org/web/20200402132841/http:/www.ti.com/lit/ug/slau356i/slau356i.pdf)
 - [Adafruit 1.8-inch TFT LCD Display](https://www.adafruit.com/product/358)
 - ECE 528/L Lab 6 - Image Processing
