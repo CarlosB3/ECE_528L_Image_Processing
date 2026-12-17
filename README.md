@@ -112,6 +112,6 @@ The program successfully cycles between the Cat and Pikachu images, applies Sobe
 - [Adafruit 1.8-inch TFT LCD Display](https://www.adafruit.com/product/358)
 - [MSP432P401R SimpleLink Microcontroller LaunchPad Development Kit User's Guide](https://docs.rs-online.com/3934/A700000006811369.pdf)
 - [MSP432P401R Datasheet](https://www.ti.com/lit/ds/slas826e/slas826e.pdf)
-- [Robot Systems Learning Kit (TI-RSLK) User Guide]([https://docs.rs-online.com/3934/A700000006811369.pdf](https://www.ti.com/lit/ml/sekp166/sekp166.pdf?ts=1797470740602))
-- [ST7735R Datasheet]([https://www.ti.com/lit/ds/slas826e/slas826e.pdf](https://cdn-shop.adafruit.com/datasheets/ST7735R_V0.2.pdf))
+- [Robot Systems Learning Kit (TI-RSLK) User Guide](https://www.ti.com/lit/ml/sekp166/sekp166.pdf?ts=1797470740602)
+- [ST7735R Datasheet](https://cdn-shop.adafruit.com/datasheets/ST7735R_V0.2.pdf)
 - ECE 528/L Lab 6 - Image Processing
